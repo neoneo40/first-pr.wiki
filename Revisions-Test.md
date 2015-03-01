@@ -4,3 +4,4 @@
 - 4번째 댓글
 - 마지막에 들어간거랑만 비교해야 되는것 같은데?
 - FAQ, 문서, 샘플 코드, 설명 등을 정리
+- [Snowplow overview · snowplow/snowplow Wiki · GitHub](https://github.com/snowplow/snowplow/wiki/Snowplow-overview): 위키 아주 잘 정리되어 있음
